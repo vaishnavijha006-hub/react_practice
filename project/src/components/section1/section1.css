@@ -2,7 +2,7 @@
 *{
     margin:0px;
     padding:0px;
-    color:white;
+    box-sizing: border-box;
 }
 .navbar {
     padding:20px 20px;
@@ -10,8 +10,8 @@
     width: 100%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
     color:white;
+    justify-content: space-between;
 }
 .hero {
     width: 100%;
@@ -28,7 +28,8 @@
     display:flex;
     align-items: center;
     justify-content: space-evenly;
-    width:70%
+    width:70%;
+    color:white;
 }
 
 .logo{
@@ -36,6 +37,7 @@
     font-weight: 100;
     font-size:60px;
     padding-top: 20px;
+    color:white;
 }
 
 input{
@@ -58,6 +60,7 @@ input{
     flex-direction: column;
     align-items:center;
     justify-content: left;
+    color:white;
     
 }
 

@@ -1,0 +1,72 @@
+
+.section3 {
+    width: 100%;
+    height: 500px;
+
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("/background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+    color: white;
+}
+
+/* LEFT SECTION */
+
+.left {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left h5 {
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+.left h1 {
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.left p {
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 450px;
+}
+
+.btn {
+    width: 160px;
+    padding: 15px;
+    background-color: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* RIGHT SECTION */
+
+.right {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.right h1 {
+    font-size: 25px;
+    font-weight: 500;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+}
